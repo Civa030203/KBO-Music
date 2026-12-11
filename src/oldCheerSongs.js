@@ -432,7 +432,7 @@ export const cheerSongs = {
       { title: "No.57 페드로 발데스", playerID: "77157", memory: 2017, lyrics: "안! 타! 발데스 Go! 안! 타! 발데스 Go!", misc: "2007 시즌 종료 후 방출" },
       { title: "No.30 허도환", playerID: "77243", hasIntro: true, memory: 2024, lyrics: "오오오오 LG의 허도환 오오오오 LG의 허도환 오오오오 LG의 허도환 무적 LG의 허도환 (안타!)\n오오오오 LG의 허도환 오오오오 LG의 허도환 오오오오 LG의 허도환 무적 LG의 허도환 (안타!)", misc: "2024 시즌 종료 후 은퇴" },
       { title: "No.94 현재윤", playerID: "72427", hasIntro: true, memory: 2017, lyrics: "LG 현재윤 LG 현재윤 LG 현재윤 워우워어\nLG 현재윤 LG 현재윤 LG 현재윤 워우워어", misc: "2014 시즌 종료 후 은퇴" },
-      { title: "No.51 홍창기", playerID: "66108", hasIntro: true, memory: 2026, lyrics: "홍창기 안타 안타 날려 홍창기 홍창기 안타 날려버려라 홍창기 안타 안타 날려 홍창기 무적LG의 승리를 위해\n홍창기 안타 안타 날려 홍창기 홍창기 안타 날려버려라 홍창기 안타 안타 날려 홍창기 무적LG의 승리를 위해", misc: "2026년 12월 10일 FA로 KIA 이적" }
+      { title: "No.51 홍창기", playerID: "66108", hasIntro: true, memory: 2026, lyrics: "홍창기 안타 안타 날려 홍창기 홍창기 안타 날려버려라 홍창기 안타 안타 날려 홍창기 무적LG의 승리를 위해\n홍창기 안타 안타 날려 홍창기 홍창기 안타 날려버려라 홍창기 안타 안타 날려 홍창기 무적LG의 승리를 위해", misc: "2026년 12월 10일 FA로 KIA 이적" },
       { title: "No.5 홍현우", playerID: "90695", memory: 2017, lyrics: "날려라 날려라 날려라 홍현우 홍현우\n날려라 날려라 날려라 홍현우 홍현우", misc: "2004 시즌 후 트레이드로 KIA 이적" },
       { title: "No.0 황목치승", playerID: "63077", hasIntro: true, memory: 2017, lyrics: "황목치승 LG의 승리 위하여 오오오오오오 무적 LG 황목치승 파이팅\n황목치승 LG의 승리 위하여 오오오오오오 무적 LG 황목치승 파이팅", misc: "2017년 10월 20일 은퇴" }
     ]
