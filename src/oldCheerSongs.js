@@ -202,6 +202,7 @@ export const cheerSongs = {
       { title: "No.33 김주형", playerID: "74605", hasIntro: true, memory: 2019, lyrics: "KIA의 김주형 힘차게 날려봐 화끈하게 KIA의 김주형 화이팅 KIA의 김주형 힘차게 날려봐 화끈하게 김주형\nKIA의 김주형 힘차게 날려봐 화끈하게 KIA의 김주형 화이팅 KIA의 김주형 힘차게 날려봐 화끈하게 김주형", misc: "2019년 9월 18일 은퇴" },
       { title: "No.11 김진우", playerID: "72641", hasIntro: true, memory: 2017, lyrics: "워어어 KIA의 김진우 워어어 KIA의 김진우 마운드를 지배하라 타이거즈 김진우\n워어어 KIA의 김진우 워어어 KIA의 김진우 마운드를 지배하라 타이거즈 김진우", misc: "2018년 10월 19일 방출" },
       { title: "No.6 김태진", playerID: "64984", memory: 2021, lyrics: "KIA의 김태진 김태진 (김태진!) KIA의 김태진 (김태진!) 안타 날려버려 KIA 김태진 (김태진!)\nKIA의 김태진 김태진 (김태진!) KIA의 김태진 (김태진!) 안타 날려버려 KIA 김태진 (김태진!)", misc: "2022년 4월 24일 트레이드로 키움 이적" },
+      { title: "No.27 김호령", playerID: "65653", memory: 2026, lyrics: "오오오 김호령 오오오오 김호령 호령 호령 김호령 타이거즈 김호령\n오오오 김호령 오오오오 김호령 호령 호령 김호령 타이거즈 김호령 파이팅", misc: "2026년 12월 20일 FA로 키움 이적" },
       { title: "No.6 나주환", playerID: "73209", memory: 2021, lyrics: "나주환 안타 나주환 나주환 안타 나주환", misc: "2021년 10월 12일 은퇴" },
       { title: "No.29 나지완", playerID: "78629", hasIntro: true, memory: 2022, lyrics: "KIA 타이거즈 나지완 오오오오오오오 타이거즈 승리 위하여 오오오오오오오\nKIA 타이거즈 나지완 오오오오오오오 타이거즈 승리 위하여 오오오오오오오", misc: "2022년 10월 7일 은퇴" },
       { title: "No.98 노수광", playerID: "63704", hasIntro: true, memory: 2016, lyrics: "노수광 오에오에오 노수광 오에오에오 노수광 오에오에오 노수광 오에오에오\n노수광 오에오에오 노수광 오에오에오 노수광 오에오에오 노수광 오에오에오", misc: "2017년 4월 7일 트레이드로 SK 이적" },
