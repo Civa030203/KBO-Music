@@ -139,6 +139,7 @@ export const cheerSongs = {
       },
       { title: "No.16 박승욱", playerID: "62802", memory: 2021, lyrics: "박승욱 안타 날려라 오오오오오오오 박승욱 안타 날려라 오오오오오오오오\n박승욱 안타 날려라 오오오오오오오 박승욱 안타 날려라 오오오오오오오오", misc: "2021년 10월 13일 방출 후 롯데 이적" },
       { title: "No.9 박용근", playerID: "77104", hasIntro: true, memory: 2017, lyrics: "KT 위즈 박용근 파이팅 KT 위즈 박용근 파이팅 KT 위즈 철벽 내야 박용근 파이팅\nKT 위즈 박용근 파이팅 KT 위즈 박용근 파이팅 철벽 내야 박용근 파이팅 워어", misc: "2017년 7월 17일 은퇴" },
+      { title: "No.27 배정대", playerID: "64166", hasIntro: true, memory: 2026, lyrics: "KT 배정대 나나나난나나 KT 배정대 나나나난나나 KT 배정대 나나나난나나 KT 위즈 승리를 위해\nKT 배정대 나나나난나나 KT 배정대 나나나난나나 KT 배정대 나나나난나나 KT 위즈 승리를 위해 1루! 2루! 3루! 홈! 빵야!", misc: "2026년 12월 21일 사인 앤드 트레이드로 두산 이적" },
       { title: "No.28 송민섭", playerID: "64012", hasIntro: true, memory: 2025, lyrics: "송민섭이 섭이 섭이 섭이 KT 위즈의 폭풍 질주 송민섭 송민섭이 섭이 섭이 섭이 KT 위즈의 폭풍 질주 송민섭\n송민섭! 송민섭! 송민섭! 송민섭!", misc: "2025년 11월 28일 방출" },
       { title: "No.35 신명철", playerID: "71504", hasIntro: true, memory: 2017, lyrics: "KT 워어 신명철 워어 신명철 KT 위즈 신명철 워우워어\nKT 워어 신명철 워어 신명철 KT 위즈 신명철 워우워어 (신! 명! 철!)", misc: "2015 시즌 종료 후 은퇴" },
       { title: "No.56 신본기", playerID: "62556", hasIntro: true, memory: 2024, lyrics: "KT 위즈 신본기 KT 위즈 승리 위하여 KT 위즈 신본기 파이팅\nKT 위즈 신본기 안타 KT 위즈 승리 위하여 KT 위즈 신본기 파이팅 (신! 본! 기!)", misc: "2024 시즌 종료 후 은퇴" },
@@ -202,7 +203,7 @@ export const cheerSongs = {
       { title: "No.33 김주형", playerID: "74605", hasIntro: true, memory: 2019, lyrics: "KIA의 김주형 힘차게 날려봐 화끈하게 KIA의 김주형 화이팅 KIA의 김주형 힘차게 날려봐 화끈하게 김주형\nKIA의 김주형 힘차게 날려봐 화끈하게 KIA의 김주형 화이팅 KIA의 김주형 힘차게 날려봐 화끈하게 김주형", misc: "2019년 9월 18일 은퇴" },
       { title: "No.11 김진우", playerID: "72641", hasIntro: true, memory: 2017, lyrics: "워어어 KIA의 김진우 워어어 KIA의 김진우 마운드를 지배하라 타이거즈 김진우\n워어어 KIA의 김진우 워어어 KIA의 김진우 마운드를 지배하라 타이거즈 김진우", misc: "2018년 10월 19일 방출" },
       { title: "No.6 김태진", playerID: "64984", memory: 2021, lyrics: "KIA의 김태진 김태진 (김태진!) KIA의 김태진 (김태진!) 안타 날려버려 KIA 김태진 (김태진!)\nKIA의 김태진 김태진 (김태진!) KIA의 김태진 (김태진!) 안타 날려버려 KIA 김태진 (김태진!)", misc: "2022년 4월 24일 트레이드로 키움 이적" },
-      { title: "No.27 김호령", playerID: "65653", memory: 2026, lyrics: "오오오 김호령 오오오오 김호령 호령 호령 김호령 타이거즈 김호령\n오오오 김호령 오오오오 김호령 호령 호령 김호령 타이거즈 김호령 파이팅", misc: "2026년 12월 20일 FA로 키움 이적" },
+      { title: "No.27 김호령", playerID: "65653", hasIntro: true, memory: 2026, lyrics: "오오오 김호령 오오오오 김호령 호령 호령 김호령 타이거즈 김호령\n오오오 김호령 오오오오 김호령 호령 호령 김호령 타이거즈 김호령 파이팅", misc: "2026년 12월 20일 FA로 키움 이적" },
       { title: "No.6 나주환", playerID: "73209", memory: 2021, lyrics: "나주환 안타 나주환 나주환 안타 나주환", misc: "2021년 10월 12일 은퇴" },
       { title: "No.29 나지완", playerID: "78629", hasIntro: true, memory: 2022, lyrics: "KIA 타이거즈 나지완 오오오오오오오 타이거즈 승리 위하여 오오오오오오오\nKIA 타이거즈 나지완 오오오오오오오 타이거즈 승리 위하여 오오오오오오오", misc: "2022년 10월 7일 은퇴" },
       { title: "No.98 노수광", playerID: "63704", hasIntro: true, memory: 2016, lyrics: "노수광 오에오에오 노수광 오에오에오 노수광 오에오에오 노수광 오에오에오\n노수광 오에오에오 노수광 오에오에오 노수광 오에오에오 노수광 오에오에오", misc: "2017년 4월 7일 트레이드로 SK 이적" },
@@ -350,6 +351,7 @@ export const cheerSongs = {
         ], misc: "2019년 1월 17일 트레이드로 KIA 이적"
       },
       { title: "No.6 박경수", playerID: "73113", hasIntro: true, memory: 2017, lyrics: "날려라 날려라 박경수 안타 박경수 (안타!) 날려라 날려라 박경수 안타 박경수 (안타!)", misc: "2014년 11월 28일 FA로 KT 이적" },
+      { title: "No.27 박동원", playerID: "79365", hasIntro: true, memory: 2026, lyrics: "시원하게 (쏴!) 쏘아올려 (쏴!) 무적LG 박동원 (안타!) 승리위해 저 끝까지 날려버려 박동원 (홈런!)\n시원하게 (쏴!) 쏘아올려 (쏴!) 무적LG 박동원 (안타!) 승리위해 저 끝까지 날려버려 박동원 (홈런!)", misc: "2026년 12월 21일 FA로 두산 이적" },
       {
         title: "No.25 박병호", playerID: "75125", memory: 2017,
         cheers: [
@@ -452,6 +454,7 @@ export const cheerSongs = {
       { title: "No.49 강진성", playerID: "62925", hasIntro: true, memory: 2022, lyrics: "두산 베어스 강진성 안타를 날려버려라 저 멀리 하늘 끝까지 (날려버려 강진성!)\n뜨거운 열정을 모아 안타를 날려버려라 저 멀리 하늘 끝까지 (날려버려 강진성!)", misc: "2023년 5월 25일 트레이드로 SSG 이적" },
       { title: "No.14 고영민", playerID: "72214", hasIntro: true, memory: 2023, lyrics: "(빰빠밤빰빰빰) 고젯! (빰빠밤빰빰빰빰) 안타! (빰빠밤빰빰빰) 고젯! (빰빠밤빰빰빰빰) 안타! (빰빠밤빰빰빰) 고젯! (빰 또로롱 또로롱) 안타!", misc: "2016년 11월 22일 은퇴" },
       { title: "No.15 국해성", playerID: "79290", hasIntro: true, memory: 2021, lyrics: "오 두산의 국해성 오 두산의 국해성 오 두산의 국해성 오오오오\n오 두산의 국해성 오 두산의 국해성 오 두산의 국해성 오오오오", misc: "2022년 3월 11일 방출 후 롯데 이적" },
+      { title: "No.22 김기연", playerID: "66112", hasIntro: true, memory: 2026, lyrics: "김기연 안타 날려라 김기연 홈런 날려라 베어스 승리 위해 오오오 김기연\n김기연 안타 날려라 김기연 홈런 날려라 베어스의 승리 위하여 오 김기연", misc: "2026년 12월 21일 트레이드로 KT 이적" },
       { title: "No.18 김동주", playerID: "98218", hasIntro: true, memory: 2017, lyrics: "동주 동주 김동주 (헤이!) 김동주 (헤이!) 김동주 (헤이!) 동주 동주 김동주 (헤이!) 홈런 김동주 (홈런!)\n동주 동주 김동주 (헤이!) 김동주 (헤이!) 김동주 (헤이!) 동주 동주 김동주 (헤이!) 홈런 김동주 (홈런!)", misc: "2014년 11월 20일 은퇴" },
       { title: "No.10 김민혁", playerID: "65269", hasIntro: true, memory: 2026, lyrics: "최강 두산 김민혁 최강 두산 김민혁 워어어어어어어 안타 날려라\n최강 두산 김민혁 최강 두산 김민혁 워어어어어어어 안타 날려라", misc: "2026년 10월 19일 방출" },
       { title: "No.52 김재호", playerID: "74206", hasIntro: true, memory: 2024, lyrics: "오 김재호 (유후!) 최강 두산 김재호 (유후!) 오 김재호 (유후! )두산 김재호 오\n김재호 (유후!) 최강 두산 김재호 (유후!) 오 김재호 (유후!) 두산 김재호", misc: "2024년 11월 14일 은퇴" },
